@@ -1,0 +1,6 @@
+# Ignore sensitive Wi-Fi credentials and local build outputs
+firmware/secrets.h
+*.bin
+*.elf
+.DS_Store
+__pycache__/
